@@ -7,7 +7,7 @@
 > **High-Performance WebGPU Parallel Marching Cubes & Isosurface Extraction Engine**  
 > *Zero-copy GPU isosurface extraction, procedural scalar fields, and Lorensen & Cline canonical lookup tables with WebGPU Compute & Three.js adapters.*
 
-[![CI](https://github.com/nff747/marching-cubes-wgsl/actions/workflows/ci.yml/badge.svg)](https://github.com/nff747/marching-cubes-wgsl/actions)
+[![CI](https://github.com/n1khy/marching-cubes-wgsl/actions/workflows/ci.yml/badge.svg)](https://github.com/n1khy/marching-cubes-wgsl/actions)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![WebGPU](https://img.shields.io/badge/WebGPU-Enabled-cyan.svg)](https://w3.org/TR/webgpu/)
 [![Vitest](https://img.shields.io/badge/Tested%20With-Vitest-green.svg)](https://vitest.dev/)
@@ -165,7 +165,7 @@ npm run benchmark
 
 ## 📜 License
 
-Apache 2.0 &copy; 2026 [nff747](https://github.com/nff747). Authored with high-performance WebGPU graphics architectures.
+Apache 2.0 &copy; 2026 [n1khy](https://github.com/n1khy). Authored with high-performance WebGPU graphics architectures.
 
 ### 4. Procedural Volumetric Noise Fields
 
@@ -184,4 +184,4 @@ const mesh = CPUReferenceMarcher.extractMesh(
 
 ---
 
-*A component of the [Lunar Paradox](https://lunarparadox.com) applied systems & graphics laboratory. Engineered by nff747.*
+*A component of the [Lunar Paradox](https://lunarparadox.com) applied systems & graphics laboratory. Engineered by n1khy.*

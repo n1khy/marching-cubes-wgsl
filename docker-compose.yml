@@ -1,0 +1,6 @@
+services:
+  marching-cubes-wgsl:
+    build: .
+    container_name: marching-cubes-wgsl-dev
+    volumes:
+      - .:/app

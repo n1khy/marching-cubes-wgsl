@@ -4,10 +4,10 @@
  * and zero-copy vertex output.
  */
 
-import { GridConfig } from '../types';
-import { EDGE_TABLE, TRIANGLE_TABLE } from '../tables/marchingTables';
-import { densityFieldShader } from '../shaders/densityField.wgsl';
-import { marchingCubesShader } from '../shaders/marchingCubes.wgsl';
+import type { GridConfig } from '../types/index.js';
+import { EDGE_TABLE, TRIANGLE_TABLE } from '../tables/marchingTables.js';
+import { densityFieldShader } from '../shaders/densityField.wgsl.js';
+import { marchingCubesShader } from '../shaders/marchingCubes.wgsl.js';
 
 export class MarchingCubesExtractor {
   private device: GPUDevice | null = null;

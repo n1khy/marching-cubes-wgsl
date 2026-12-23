@@ -4,7 +4,7 @@
  * Wraps extracted Marching Cubes vertex and normal buffers into Three.js renderable geometries.
  */
 
-import { MarchingMesh } from '../types';
+import type { MarchingMesh } from '../types/index.js';
 
 export class ThreeMeshAdapter {
   /**

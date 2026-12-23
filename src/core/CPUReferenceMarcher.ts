@@ -3,9 +3,9 @@
  * Validates canonical edge tables, triangle index mappings, and isosurface extraction.
  */
 
-import { EDGE_TABLE, TRIANGLE_TABLE, CORNER_OFFSETS, EDGE_CONNECTIONS } from '../tables/marchingTables';
-import { MarchingMath } from '../utils/math';
-import { MarchingMesh } from '../types';
+import { EDGE_TABLE, TRIANGLE_TABLE, CORNER_OFFSETS, EDGE_CONNECTIONS } from '../tables/marchingTables.js';
+import { MarchingMath } from '../utils/math.js';
+import type { MarchingMesh } from '../types/index.js';
 
 export class CPUReferenceMarcher {
   public static extractMesh(
